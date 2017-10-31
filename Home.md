@@ -4,7 +4,7 @@ major={time consuming or important}
 
 Major:
 - [ ] Package validator to check if packages are correct -> abstract class?
-- [ ] ?
+- [ ] Check/autoload muninn env in some way?
 
 Minor:
 - [ ] Rename "desc" to "description" in muninn packages
