@@ -5,6 +5,7 @@ major={time consuming or important}
 Major:
 - [ ] Package validator to check if packages are correct -> abstract class?
 - [ ] Check/autoload muninn env in some way?
+- [ ] Refactor builder.py to be become less hard-coded (->func call by for loop over tuples)
 
 Minor:
 - [ ] Fix up autogenerate readme file and refactor into library
