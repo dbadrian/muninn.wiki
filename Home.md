@@ -3,6 +3,7 @@ Welcome to the muninn wiki!
 major={time consuming or important}
 
 Major:
+- [ ] Refactor common into sensible subclasses. Its too messy right now, where names are not logical.
 - [ ] Package validator to check if packages are correct -> abstract class?
 - [ ] Check/autoload muninn env in some way?
 - [ ] Refactor builder.py to be become less hard-coded (->func call by for loop over tuples)
